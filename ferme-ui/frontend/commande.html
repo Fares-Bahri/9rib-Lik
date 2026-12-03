@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon panier</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <nav>
+    <a href="../index.php?action=home">← Accueil du site</a>
+    <a href="produits.html">Produits</a>
+    <a href="produits.html">Produits</a>
+    <a href="commande.html">Mon panier <span id="compteur" class="compteur">0</span></a>
+    <a href="commandes.html">Mes commandes</a>
+  </nav>
+
+  <header>
+    <h1>Votre panier</h1>
+    <p>Livraison gratuite dès 45 DT d'achats, sinon 3 DT.</p>
+  </header>
+
+  <main>
+    <div class="panier-layout">
+      <div>
+        <div class="boite">
+          <h2>Vos articles</h2>
+          <div id="articles"></div>
+        </div>
+        <div class="offre" id="offre"></div>
+      </div>
+
+      <div class="boite" id="resume">
+        <h2>Informations</h2>
+
+        <div class="deux-col">
+          <div><label>Prénom *</label><input type="text" id="prenom"></div>
+          <div><label>Nom *</label><input type="text" id="nom"></div>
+        </div>
+        <label>Téléphone *</label>
+        <input type="tel" id="telephone">
+        <label>Email *</label>
+        <input type="email" id="email">
+        <label>Adresse de livraison *</label>
+        <input type="text" id="adresse" placeholder="Rue, ville, code postal">
+        <label>Note pour la ferme (facultatif)</label>
+        <input type="text" id="note">
+
+        <h3 class="titre-section">Moyen de paiement</h3>
+        <div class="modes">
+          <label class="mode"><input type="radio" name="paiement" value="especes" checked> 💵 Espèces à la
+            livraison</label>
+          <label class="mode"><input type="radio" name="paiement" value="carte"> 💳 Carte bancaire</label>
+        </div>
+
+        <div id="bloc-especes" class="bloc-paiement">
+          <p class="cash-question">Vous avez <strong id="montant-especes">0.000 DT</strong> ?</p>
+          <small>Préparez le montant exact, vous le remettrez au livreur.</small>
+        </div>
+
+        <div id="bloc-carte" class="bloc-paiement" style="display:none">
+          <label>Numéro de carte *</label>
+          <input type="text" id="carte-numero" inputmode="numeric" placeholder="1234 5678 9012 3456" maxlength="19"
+            autocomplete="off">
+          <div class="deux-col">
+            <div><label>Date d'expiration *</label><input type="text" id="carte-exp" inputmode="numeric"
+                placeholder="MM/AA" maxlength="5" autocomplete="off"></div>
+            <div><label>Code de sûreté *</label><input type="password" id="carte-cvv" inputmode="numeric"
+                placeholder="CVV" maxlength="4" autocomplete="off"></div>
+          </div>
+          <label>Nom et prénom du titulaire *</label>
+          <input type="text" id="carte-nom" autocomplete="off">
+          <label>Email *</label>
+          <input type="email" id="carte-email" autocomplete="off">
+          <small class="note-secu">🔒 Paiement simulé : aucune donnée de carte n'est enregistrée.</small>
+        </div>
+
+        <div class="resume-ligne"><span>Sous-total</span><span id="sous-total">0.000 DT</span></div>
+        <div class="resume-ligne"><span>Livraison</span><span id="frais">3.000 DT</span></div>
+        <div class="resume-total"><span>Total</span><strong id="total">0.000 DT</strong></div>
+
+        <p id="erreur" class="message-erreur"></p>
+        <button class="btn-plein" onclick="confirmerCommande()">Confirmer la commande</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>© 2026 Projet agriculture</footer>
+  <script src="js/commun.js"></script>
+  <script src="js/commande.js"></script>
+</body>
+
+</html>

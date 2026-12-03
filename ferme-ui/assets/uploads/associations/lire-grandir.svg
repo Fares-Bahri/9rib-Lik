@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Livre ouvert pour l'éducation">
+  <defs>
+    <linearGradient id="ciel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e3f1e6"/>
+      <stop offset="1" stop-color="#fbe3cc"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#ciel)"/>
+  <circle cx="664" cy="86" r="58" fill="#fbb27a" opacity=".85"/>
+  <circle cx="120" cy="420" r="130" fill="#9ed8b3" opacity=".4"/>
+  <g transform="translate(400 268)">
+    <path d="M0-46C-42-84-108-92-168-70v176c60-22 126-14 168 24Z" fill="#ffffff" stroke="#1f8a4f" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M0-46C42-84 108-92 168-70v176c-60-22-126-14-168 24Z" fill="#ffffff" stroke="#1f8a4f" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M0-46v170" stroke="#123524" stroke-width="8" stroke-linecap="round"/>
+    <g stroke="#cfcabe" stroke-width="7" stroke-linecap="round">
+      <path d="M-136-40c34-10 70-6 104 8M-136-8c34-10 70-6 104 8M-136 24c34-10 70-6 104 8"/>
+      <path d="M136-40c-34-10-70-6-104 8M136-8c-34-10-70-6-104 8M136 24c-34-10-70-6-104 8"/>
+    </g>
+  </g>
+  <g fill="#1f8a4f" opacity=".8">
+    <circle cx="212" cy="128" r="10"/>
+    <circle cx="596" cy="340" r="8"/>
+    <circle cx="548" cy="176" r="6"/>
+  </g>
+</svg>

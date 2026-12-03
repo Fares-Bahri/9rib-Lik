@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Illustration solidarité">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dcefe2"/>
+      <stop offset="1" stop-color="#fbe3cc"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="660" cy="80" r="150" fill="#9ed8b3" opacity=".45"/>
+  <circle cx="110" cy="430" r="170" fill="#fbd0a4" opacity=".45"/>
+  <g transform="translate(400 235)">
+    <path d="M0 95c-78-52-130-93-130-146 0-38 30-66 66-66 28 0 50 16 64 40 14-24 36-40 64-40 36 0 66 28 66 66 0 53-52 94-130 146Z" fill="#1f8a4f" opacity=".92"/>
+    <path d="M-105 80c-24 20-36 47-36 74h282c0-27-12-54-36-74" fill="none" stroke="#123524" stroke-width="12" stroke-linecap="round"/>
+  </g>
+</svg>

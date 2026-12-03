@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fruits et légumes</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <nav>
+    <a href="../index.php?action=home">← Accueil du site</a>
+    <a href="produits.html">Produits</a>
+    <a href="produits.html">Produits</a>
+    <a href="commande.html">Mon panier <span id="compteur" class="compteur">0</span></a>
+    <a href="commandes.html">Mes commandes</a>
+  </nav>
+
+  <header>
+    <h1>Fruits et légumes frais de nos fermes</h1>
+    <p>Des produits locaux et de saison. Vous commandez directement, la ferme prépare votre part.</p>
+    <div class="etapes">
+      <span class="pastille p-vert">Fermes</span><span class="fleche">→</span>
+      <span class="pastille p-vif">Commande</span><span class="fleche">→</span>
+      <span class="pastille p-orange">Confirmation</span>
+    </div>
+  </header>
+
+  <main>
+    <div class="filtres">
+      <input type="text" id="recherche" placeholder="Rechercher un produit">
+      <select id="filtre-cat">
+        <option value="tous">Fruits et légumes</option>
+        <option value="Légumes">Légumes</option>
+        <option value="Fruits">Fruits</option>
+      </select>
+      <select id="filtre-stock">
+        <option value="tous">Tous les stocks</option>
+        <option value="stock">En stock</option>
+        <option value="rupture">Rupture de stock</option>
+      </select>
+    </div>
+    <div id="liste-produits" class="grille"></div>
+  </main>
+
+  <footer>© 2026 Projet agriculture</footer>
+  <script src="js/commun.js"></script>
+  <script src="js/produits.js"></script>
+</body>
+
+</html>

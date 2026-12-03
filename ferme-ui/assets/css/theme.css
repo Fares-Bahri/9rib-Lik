@@ -1,0 +1,82 @@
+button.theme-toggle{width:40px;height:40px;padding:0;margin:0;border-radius:50%;display:inline-grid;place-items:center;
+  background:#fff;color:#123524;border:1px solid #d9d5cb;font-size:18px;line-height:1;box-shadow:none;cursor:pointer;
+  transition:transform .25s,background .2s}
+button.theme-toggle::before{content:"\263E"}
+button.theme-toggle:not(:disabled):hover{background:#f2ede4;color:#123524;box-shadow:none;transform:rotate(18deg)}
+.top-actions{display:flex;align-items:center;gap:12px}
+.captcha{margin-top:18px;display:flex;justify-content:center;overflow-x:auto}
+
+html[data-theme="light"]{color-scheme:light}
+
+html[data-theme="dark"]{
+  color-scheme:dark;
+    --creme:#0e1612;--bord:#25352b;--texte:#e4ede6;--doux:#9db2a5;--vert-fonce:#e4ede6;--vert-pale:#16382a;
+  --rouge:#ff8a7a;--ombre:0 14px 30px rgba(0,0,0,.45);--carte:#16211b;--carte2:#1b2922;
+    --bg:#0e1612;--card:#16211b;--txt:#e4ede6;--side:#0a120e;--side2:#15271d;
+}
+html[data-theme="dark"] a{color:#6fd49a}
+html[data-theme="dark"] ::placeholder{color:#7f9488}
+
+html[data-theme="dark"] :where(.nav-liens a,.espace-nav a,.filtres input,.filtres select,.carte,.fiche div,.prods li,.container,
+  input[type=text],input[type=email],input[type=password],input[type=tel],input[type=search],select,textarea,
+  .entete-contenu,.carte-profil,.champ input,.champ select,.champ textarea,.type-puce,.carte-assoc,.assoc-detail,
+  .stat-don,.assistant-panel,.assistant-form,.pagination a,.pagination span){background:var(--carte)}
+html[data-theme="dark"] :where(.type-option,.langue-option,.notif-liste,.note-admin,.assoc-cta,.assoc-recap,.table-dons th,
+  .face-panel,.face-note,.miniature,.apercu-assoc){background:var(--carte2)}
+html[data-theme="dark"] .nav{background:rgba(14,22,18,.92)}
+html[data-theme="dark"] .face-panel{border-color:var(--bord)}
+html[data-theme="dark"] .type-puce{border-color:#4a5d52}
+html[data-theme="dark"] .piste{background:#3a4a40}
+html[data-theme="dark"] .bulle{opacity:.18}
+html[data-theme="dark"] :where(.avatar-grand,.avatar-apercu,.avatar-pastille){border-color:var(--carte)}
+html[data-theme="dark"] .assistant-entete{background:#1f5a3a}
+html[data-theme="dark"] table.users th{color:#6fd49a}
+
+html[data-theme="dark"] .assistant-msg.bot,
+html[data-theme="dark"] .notif-ligne:hover,
+html[data-theme="dark"] .pagination a:hover,
+html[data-theme="dark"] .badge-p.langue,
+html[data-theme="dark"] .btn.sec,
+html[data-theme="dark"] .miniature,
+html[data-theme="dark"] .apercu-assoc{background:var(--carte2)}
+html[data-theme="dark"] .assistant-msg.bot{color:var(--texte)}
+html[data-theme="dark"] .btn.sec,
+html[data-theme="dark"] .badge-p.langue{color:var(--txt)}
+html[data-theme="dark"] .badge-p.admin{background:#1f5a3a}
+
+html[data-theme="dark"] .alert-success,
+html[data-theme="dark"] .tag,
+html[data-theme="dark"] .nav-liens a.on,
+html[data-theme="dark"] .espace-nav a.on,
+html[data-theme="dark"] .statut.accepte,
+html[data-theme="dark"] .assistant-liens a,
+html[data-theme="dark"] .btn-secondaire,
+html[data-theme="dark"] .avatar-grand,
+html[data-theme="dark"] .langue-option:has(input:checked),
+html[data-theme="dark"] .face-etat,
+html[data-theme="dark"] .badge,
+html[data-theme="dark"] .badge.accepte{color:#8fe0b0}
+html[data-theme="dark"] .alert-success{border-color:#2a6a46}
+html[data-theme="dark"] .badge,
+html[data-theme="dark"] .badge.accepte{background:#17402a}
+html[data-theme="dark"] .btn-secondaire:hover,
+html[data-theme="dark"] .face-panel button[data-face-stop]:hover,
+html[data-theme="dark"] .face-panel button[data-face-delete]:hover,
+html[data-theme="dark"] .assistant-liens a:hover{background:#1f5a3a;color:#fff}
+
+html[data-theme="dark"] .tag.orange,
+html[data-theme="dark"] .badge-p.producteur{background:#3a2a18;color:#f2c48d}
+html[data-theme="dark"] .statut.attente,
+html[data-theme="dark"] .badge.warn,
+html[data-theme="dark"] .badge.attente{background:#3a3018;color:#f0cf8a}
+html[data-theme="dark"] .alert-error,
+html[data-theme="dark"] .statut.refuse,
+html[data-theme="dark"] .badge.off,
+html[data-theme="dark"] .badge.refuse,
+html[data-theme="dark"] .env,
+html[data-theme="dark"] .btn.del{background:#3a1b19;color:#ffb4ab}
+html[data-theme="dark"] .alert-error{border-color:#6b2a26}
+
+html[data-theme="dark"] button.theme-toggle{background:var(--carte);color:#f2d98a;border-color:var(--bord)}
+html[data-theme="dark"] button.theme-toggle::before{content:"\2600"}
+html[data-theme="dark"] button.theme-toggle:not(:disabled):hover{background:#223228;color:#f2d98a}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Confirmation</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <nav>
+    <a href="../index.php?action=home">← Accueil du site</a>
+    <a href="produits.html">Produits</a>
+    <a href="produits.html">Produits</a>
+    <a href="commande.html">Mon panier <span id="compteur" class="compteur">0</span></a>
+    <a href="commandes.html">Mes commandes</a>
+  </nav>
+
+  <header>
+    <h1>Commande confirmée ✅</h1>
+    <p>Merci pour votre confiance, la ferme prépare votre commande.</p>
+  </header>
+
+  <main>
+    <div class="boite" id="confirmation"></div>
+  </main>
+
+  <footer>© 2026 Projet agriculture</footer>
+  <script src="js/commun.js"></script>
+  <script>
+    const c = JSON.parse(localStorage.getItem("derniere_commande") || "null");
+    const zone = document.getElementById("confirmation");
+
+    if (!c) {
+      zone.innerHTML = "<p>Aucune commande trouvée.</p>";
+    } else {
+      const lignes = c.articles.map(a => `
+        <div class="ligne-panier">
+          <div class="mini-emoji">${emoji(a.nom)}</div>
+          <div class="ligne-info"><strong>${a.nom}</strong><small>${formatQte(a.quantite)}</small></div>
+          <div class="ligne-prix">${dt(prixPour(a.prix, a.quantite))} DT</div>
+        </div>`).join("");
+
+      const frais = parseFloat(c.frais || 0);
+      const total = parseFloat(c.total);
+      const paiement = c.paiement === "carte"
+        ? "💳 Paiement par carte bancaire"
+        : "💵 À payer en espèces à la livraison : <strong>" + dt(total) + " DT</strong>";
+
+      zone.innerHTML = `
+        <h2>Merci ${esc(c.nom)} !</h2>
+        <p>Votre commande <strong>n° ${c.id}</strong> a été confirmée.</p><br>
+        ${lignes}
+        <div class="resume-ligne"><span>Sous-total</span><span>${dt(total - frais)} DT</span></div>
+        <div class="resume-ligne"><span>Livraison</span><span>${frais > 0 ? dt(frais) + " DT" : "Gratuite 🎉"}</span></div>
+        <div class="resume-total"><span>Total</span><strong>${dt(total)} DT</strong></div>
+        <p>${paiement}</p><br>
+        <a class="btn" href="commandes.html">Suivre mes commandes</a>`;
+    }
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mes commandes</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <nav>
+    <a href="../index.php?action=home">← Accueil du site</a>
+    <a href="produits.html">Produits</a>
+    <a href="produits.html">Produits</a>
+    <a href="commande.html">Mon panier <span id="compteur" class="compteur">0</span></a>
+    <a href="commandes.html">Mes commandes</a>
+  </nav>
+
+  <header>
+    <h1>Mes commandes</h1>
+    <p>Retrouvez toutes vos commandes précédentes, suivez leur état et recommandez en un clic.</p>
+  </header>
+
+  <main>
+    <div class="recherche-tel">
+      <input type="tel" id="tel" placeholder="Votre numéro de téléphone">
+      <button onclick="charger()">Voir mes commandes</button>
+    </div>
+    <div id="liste-commandes"></div>
+  </main>
+
+  <footer>© 2026 Projet agriculture</footer>
+  <script src="js/commun.js"></script>
+  <script src="js/commandes.js"></script>
+</body>
+
+</html>
